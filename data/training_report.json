@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-12-18T21:12:22",
+  "base_model": "facebook/bart-large-cnn",
+  "train_records": 40,
+  "validation_records": 5,
+  "seed": 42,
+  "status": "failed",
+  "selected_for_inference": false,
+  "error": "PyTorch/Transformers initialization failed on this host: DLL load failed while importing _C: The operation completed successfully."
+}

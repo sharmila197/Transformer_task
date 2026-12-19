@@ -1,0 +1,7 @@
+data/onnx_models/
+*.onnx
+.env
+.streamlit/secrets.toml
+venv/
+__pycache__/
+*.pyc

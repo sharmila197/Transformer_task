@@ -1,0 +1,8 @@
+{
+  "name": "concise_beam4",
+  "min_length": 40,
+  "max_length": 115,
+  "num_beams": 4,
+  "length_penalty": 2.0,
+  "no_repeat_ngram_size": 3
+}

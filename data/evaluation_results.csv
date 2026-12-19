@@ -1,0 +1,13 @@
+Article ID,AI-generated summary,Human reference summary,ROUGE-1,ROUGE-2,ROUGE-L,Model
+0d3c8c276d079c4c225f034c69aa024cdab7869d,"Coroner's preliminary assessment is there was no foul play involved in the death. Andrew Getty, 47, had ""several health issues,"" police say. He was found on his side near a bathroom in his home, KTLA reports.","Andrew Getty's death appears to be from natural causes, police say, citing coroner's early assessment .
+In a petition for a restraining order, Getty had written he had a serious medical condition.
+Police say this is not a criminal matter at this time .",0.321,0.0759,0.2222,Pretrained BART (facebook/bart-large-cnn — ONNX Runtime)
+c71b08cede3b6edb662a2f2c95f8b543fa65e405,"Robert Lewis Burns Jr. was the original drummer in Southern rock band Lynyrd Skynyrd. Burns, 64, died after his car hit a mailbox and a tree in Cartersville, Georgia. No other cars were involved in the crash.","Robert Lewis Burns Jr. was part of Lynyrd Skynyrd's original lineup .
+His car hit a mailbox and a tree just before midnight .",0.5333,0.4138,0.5,Pretrained BART (facebook/bart-large-cnn — ONNX Runtime)
+eeafdc8b2d8130cabda5aafe352eab1198d0b9f8,"Mötley Crüe's Vince Neil reminded us again this week of the dangers of tackling ""The Star-Spangled Banner"" The late Whitney Houston set the modern standard for the national anthem at Super Bowl XXV.","Singing the national anthem is a risky proposition .
+Whitney Houston nailed it; Roseanne Barr destroyed it .",0.1887,0.1176,0.1132,Pretrained BART (facebook/bart-large-cnn — ONNX Runtime)
+9a2ffa6ad643d52e6b99b0b08e497f41ba23b2b2,"Israeli Prime Minister Benjamin Netanyahu criticized the deal six world powers struck to thwart Iran's nuclear ambitions. ""I think there's a third alternative, and that is standing firm, ratcheting up the pressure until you get a better deal,"" he said.","Netanyahu says third option is ""standing firm"" to get a better deal .
+Political sparring continues in U.S. over the deal with Iran .",0.4308,0.1905,0.2769,Pretrained BART (facebook/bart-large-cnn — ONNX Runtime)
+44d681105bcab063dfa0c80ce9cf96393677f9cc,Cassandra C. is in remission after nearly six months of forced chemo treatments. A Connecticut juvenile court judge issued a written decision denying a motion to let the teen go home. The 17-year-old started chemotherapy in November but ran away after two days.,"Judge won't allow teen leave hospital before her last chemotherapy treatment .
+Attorneys for the teen are deciding whether to appeal .
+Cassandra C. is now in remission and is no longer opposed to the chemotherapy treatments .",0.2963,0.1013,0.1975,Pretrained BART (facebook/bart-large-cnn — ONNX Runtime)

@@ -1,0 +1,12 @@
+streamlit>=1.38.0
+transformers>=4.44.0
+torch>=2.3.0
+datasets>=2.20.0
+rouge-score>=0.1.2
+evaluate>=0.4.2
+pandas>=2.2.0
+pyarrow>=15.0.0
+huggingface-hub>=0.24.0
+onnxruntime>=1.19.0
+tokenizers>=0.20.0
+numpy>=1.26.0

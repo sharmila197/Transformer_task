@@ -1,0 +1,188 @@
+{
+  "timestamp": "2026-12-18T21:28:44",
+  "model_used": "Pretrained BART (facebook/bart-large-cnn \u2014 ONNX Runtime)",
+  "validation_records_evaluated": 5,
+  "best_config": {
+    "name": "concise_beam4",
+    "min_length": 40,
+    "max_length": 115,
+    "num_beams": 4,
+    "length_penalty": 2.0,
+    "no_repeat_ngram_size": 3
+  },
+  "best_validation_scores": {
+    "avg_rouge1": 0.3749,
+    "avg_rouge2": 0.1869,
+    "avg_rougeL": 0.2996
+  },
+  "candidates": [
+    {
+      "config": {
+        "name": "concise_beam4",
+        "min_length": 40,
+        "max_length": 115,
+        "num_beams": 4,
+        "length_penalty": 2.0,
+        "no_repeat_ngram_size": 3
+      },
+      "avg_rouge1": 0.3749,
+      "avg_rouge2": 0.1869,
+      "avg_rougeL": 0.2996,
+      "mean_rouge": 0.2871,
+      "validation_samples": [
+        {
+          "id": "ee17dfb574feca82ccac5689595e47483bd23f12",
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday. He's been charged with engaging in conduct in preparation of acts of terrorism. Rashid is due to appear in Westminster Magistrates' Court on Wednesday.",
+          "reference": "London's Metropolitan Police say the man was arrested at Luton airport after landing on a flight from Istanbul .\nHe's been charged with terror offenses allegedly committed since the start of November .",
+          "rouge1": 0.411,
+          "rouge2": 0.169,
+          "rougeL": 0.3288
+        },
+        {
+          "id": "b21cd549314996de79ba0ca2636c8ced66468267",
+          "summary": "California is a breadbasket to the nation, growing more than a third of its vegetables and nearly two-thirds of its fruits and nuts. A strong dollar allows producers to import crops that may be withering under the absence of West Coast rain. The 2014 wine grape harvest was \"third in a string of great vintages this decade,\" the Wine Institute says. \"A mild winter and spring caused early bud break, although the overall length of the growing season was similar to past years,\" it says.",
+          "reference": "Americans paid more for some fruits and vegetables last year because of the drought .\nTourists will now have to ask for a glass of water at a California restaurant .\nPerhaps the only good thing is another \"great\" wine grape harvest last year .",
+          "rouge1": 0.2813,
+          "rouge2": 0.0635,
+          "rougeL": 0.1562
+        },
+        {
+          "id": "88e7dac40f3e6c159e4edc0747d0cc0f50886fbb",
+          "summary": "The Rev. Robert H. Schuller was diagnosed with esophageal cancer in August 2013. He was also the founder of Crystal Cathedral megachurch in California. His confident, breezy version of Christianity drew hordes of seekers and lapsed Christians. Bobby Schuller Jr. left \"Hour of Power\" and the pulpit at Crystal Cathedral after a short time. Crystal Cathedral Ministries filed for bankruptcy in 2010, citing debts of more than $43 million.",
+          "reference": "The Rev. Robert Schuller, 88, had been diagnosed with esophageal cancer in 2013 .\nHis TV show, \"Hour of Power,\" was enormously popular in the 1970s and 1980s .",
+          "rouge1": 0.375,
+          "rouge2": 0.1702,
+          "rougeL": 0.3125
+        },
+        {
+          "id": "6302a6cf8564e4bb4753e2dc3dae328f13edae50",
+          "summary": "Deion Sanders Jr. tweeted that he only eats \"hood doughnuts\" His father reminded him he has a trust fund, a condo and his own clothing line. \"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\" Sanders tweeted.",
+          "reference": "Deion Sanders calls out son for \"hood doughnuts\" comments .\n\"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\"",
+          "rouge1": 0.5397,
+          "rouge2": 0.459,
+          "rougeL": 0.5397
+        },
+        {
+          "id": "ffff11a2f44d731cd80c86819a89b7e227581415",
+          "summary": "Louis Jordan, 37, left Conway, South Carolina, to fish in the ocean. A storm capsized his boat and broke his mast, so he couldn't fix it right away. After his food and water ran out, it became an issue of survival. \"For him to be in his current state was pretty amazing,\" the captain says. Jordan was dehydrated and said he was hungry. He was given water and pea soup to gain some power again.",
+          "reference": "Father: \"I know he went through what he went through\"\nLouis Jordan was found on his sailboat, which was listing and in bad shape, rescuer says .\nHe appears to be in good shape, physically and mentally .",
+          "rouge1": 0.2679,
+          "rouge2": 0.0727,
+          "rougeL": 0.1607
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "balanced_beam4",
+        "min_length": 50,
+        "max_length": 135,
+        "num_beams": 4,
+        "length_penalty": 2.0,
+        "no_repeat_ngram_size": 3
+      },
+      "avg_rouge1": 0.352,
+      "avg_rouge2": 0.1771,
+      "avg_rougeL": 0.284,
+      "mean_rouge": 0.271,
+      "validation_samples": [
+        {
+          "id": "ee17dfb574feca82ccac5689595e47483bd23f12",
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday. He's been charged with engaging in conduct in preparation of acts of terrorism. Rashid is due to appear in Westminster Magistrates' Court on Wednesday.",
+          "reference": "London's Metropolitan Police say the man was arrested at Luton airport after landing on a flight from Istanbul .\nHe's been charged with terror offenses allegedly committed since the start of November .",
+          "rouge1": 0.411,
+          "rouge2": 0.169,
+          "rougeL": 0.3288
+        },
+        {
+          "id": "b21cd549314996de79ba0ca2636c8ced66468267",
+          "summary": "California is a breadbasket to the nation, growing more than a third of its vegetables and nearly two-thirds of its fruits and nuts. A strong dollar allows producers to import crops that may be withering under the absence of West Coast rain or other misfortunes elsewhere in the nation. The 2014 wine grape harvest was \"third in a string of great vintages this decade,\" the Wine Institute says. \"A mild winter and spring caused early bud break, although the overall length of the growing season was similar to past years,\" the institute says.",
+          "reference": "Americans paid more for some fruits and vegetables last year because of the drought .\nTourists will now have to ask for a glass of water at a California restaurant .\nPerhaps the only good thing is another \"great\" wine grape harvest last year .",
+          "rouge1": 0.2647,
+          "rouge2": 0.0597,
+          "rougeL": 0.1471
+        },
+        {
+          "id": "88e7dac40f3e6c159e4edc0747d0cc0f50886fbb",
+          "summary": "The Rev. Robert H. Schuller was diagnosed with esophageal cancer in August 2013. He was also the founder of Crystal Cathedral megachurch in California. His confident, breezy version of Christianity drew hordes of seekers. He preached not to convert or condemn people, but to encourage them. Bobby Schuller Jr. left \"Hour of Power\" and the pulpit at Crystal Cathedral after a short time. Crystal Cathedral Ministries filed for bankruptcy in 2010, citing debts of more than $43 million. Eventually, Schullers' grandson, also named Bobby, took over the show at a different church.",
+          "reference": "The Rev. Robert Schuller, 88, had been diagnosed with esophageal cancer in 2013 .\nHis TV show, \"Hour of Power,\" was enormously popular in the 1970s and 1980s .",
+          "rouge1": 0.3193,
+          "rouge2": 0.1368,
+          "rougeL": 0.2689
+        },
+        {
+          "id": "6302a6cf8564e4bb4753e2dc3dae328f13edae50",
+          "summary": "Deion Sanders Jr. tweeted that he only eats \"hood doughnuts\" His father reminded him he has a trust fund, a condo and his own clothing line. \"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\" Sanders tweeted.",
+          "reference": "Deion Sanders calls out son for \"hood doughnuts\" comments .\n\"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\"",
+          "rouge1": 0.5397,
+          "rouge2": 0.459,
+          "rougeL": 0.5397
+        },
+        {
+          "id": "ffff11a2f44d731cd80c86819a89b7e227581415",
+          "summary": "Louis Jordan, 37, left Conway, South Carolina, to fish in the ocean. A storm capsized his boat and broke his mast, so he couldn't fix the boat right away. After his food and water ran out, it became an issue of survival. The boat capsized two more times before he was rescued. \"For him to be in his current state was pretty amazing,\" the captain says. Jordan was dehydrated and said he was hungry. He was given water and pea soup to gain some power again. Jordan is expected to be back at Buscksport next week.",
+          "reference": "Father: \"I know he went through what he went through\"\nLouis Jordan was found on his sailboat, which was listing and in bad shape, rescuer says .\nHe appears to be in good shape, physically and mentally .",
+          "rouge1": 0.2256,
+          "rouge2": 0.0611,
+          "rougeL": 0.1353
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "detailed_beam4",
+        "min_length": 56,
+        "max_length": 142,
+        "num_beams": 4,
+        "length_penalty": 1.8,
+        "no_repeat_ngram_size": 3
+      },
+      "avg_rouge1": 0.3373,
+      "avg_rouge2": 0.1596,
+      "avg_rougeL": 0.2642,
+      "mean_rouge": 0.2537,
+      "validation_samples": [
+        {
+          "id": "ee17dfb574feca82ccac5689595e47483bd23f12",
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday. He's been charged with engaging in conduct in preparation of acts of terrorism. Rashid is due to appear in Westminster Magistrates' Court on Wednesday.",
+          "reference": "London's Metropolitan Police say the man was arrested at Luton airport after landing on a flight from Istanbul .\nHe's been charged with terror offenses allegedly committed since the start of November .",
+          "rouge1": 0.411,
+          "rouge2": 0.169,
+          "rougeL": 0.3288
+        },
+        {
+          "id": "b21cd549314996de79ba0ca2636c8ced66468267",
+          "summary": "California is a breadbasket to the nation, growing more than a third of its vegetables and nearly two-thirds of its fruits and nuts. A strong dollar allows producers to import crops that may be withering under the absence of West Coast rain or other misfortunes elsewhere in the nation. The 2014 wine grape harvest was \"third in a string of great vintages this decade,\" the Wine Institute says. \"A mild winter and spring caused early bud break, although the overall length of the growing season was similar to past years,\" the institute says. Wine grapes use relatively low water, a Wine Institute spokeswoman says.",
+          "reference": "Americans paid more for some fruits and vegetables last year because of the drought .\nTourists will now have to ask for a glass of water at a California restaurant .\nPerhaps the only good thing is another \"great\" wine grape harvest last year .",
+          "rouge1": 0.2585,
+          "rouge2": 0.0552,
+          "rougeL": 0.1497
+        },
+        {
+          "id": "88e7dac40f3e6c159e4edc0747d0cc0f50886fbb",
+          "summary": "The Rev. Robert H. Schuller was diagnosed with esophageal cancer in August 2013. He was also the founder of Crystal Cathedral megachurch in California. His confident, breezy version of Christianity drew hordes of seekers and lapsed Christians. He preached not to convert or condemn people, but to encourage them. Bobby Schuller Jr. left \"Hour of Power\" and the pulpit at Crystal Cathedral after a short time. Crystal Cathedral Ministries filed for bankruptcy in 2010, citing debts of more than $43 million. Eventually, Schullers' grandson, also named Bobby, took over the show at a different church.",
+          "reference": "The Rev. Robert Schuller, 88, had been diagnosed with esophageal cancer in 2013 .\nHis TV show, \"Hour of Power,\" was enormously popular in the 1970s and 1980s .",
+          "rouge1": 0.3115,
+          "rouge2": 0.1333,
+          "rougeL": 0.2623
+        },
+        {
+          "id": "6302a6cf8564e4bb4753e2dc3dae328f13edae50",
+          "summary": "Deion Sanders Jr. tweeted that he only eats \"hood doughnuts\" His father reminded him he has a trust fund, a condo and his own clothing line. \"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\" he tweeted. Sanders Jr., a wide receiver at Southern Methodist University, retweeted the comments.",
+          "reference": "Deion Sanders calls out son for \"hood doughnuts\" comments .\n\"You're a Huxtable with a million $ trust fund. Stop the hood stuff!\"",
+          "rouge1": 0.48,
+          "rouge2": 0.3836,
+          "rougeL": 0.4533
+        },
+        {
+          "id": "ffff11a2f44d731cd80c86819a89b7e227581415",
+          "summary": "Louis Jordan, 37, left Conway, South Carolina, to fish in the ocean. A storm capsized his boat and broke his mast, so he couldn't fix it right away. After his food and water ran out, it became an issue of survival. The Coast Guard says they have found no reason to doubt Jordan's incredible story. \"For him to be in his current state was pretty amazing,\" the captain says. Jordan was dehydrated and said he was hungry. He was given water and pea soup to gain some power again. The marina's manager says Jordan is expected to be back at Buscksport next week.",
+          "reference": "Father: \"I know he went through what he went through\"\nLouis Jordan was found on his sailboat, which was listing and in bad shape, rescuer says .\nHe appears to be in good shape, physically and mentally .",
+          "rouge1": 0.2254,
+          "rouge2": 0.0571,
+          "rougeL": 0.1268
+        }
+      ]
+    }
+  ]
+}
